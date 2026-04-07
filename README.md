@@ -1,7 +1,7 @@
-GeoTracer
+# GeoTracer
 GeoTracer is an interactive travel tracking dashboard. It allows users to pinpoint locations on a world map and automatically capture trip details using real-time reverse geocoding.
 
-Features
+# Features
 Interactive Leaflet Map: Click-to-pin functionality with precise coordinate tracking.
 
 Automatic Reverse Geocoding: Instantly fetches City, Country, and Flag data upon map interaction.
@@ -14,7 +14,7 @@ Smart State Management: Uses Context API for global data and State Lifting for c
 
 Responsive Design: Modern UI with support for Light and Dark themes.
 
-Tech Stack
+# Tech Stack
 Framework: React (Hooks, Context API)
 
 Language: TypeScript
