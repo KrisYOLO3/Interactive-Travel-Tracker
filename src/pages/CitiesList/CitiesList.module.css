@@ -1,0 +1,30 @@
+.citiesList{
+    background-color: transparent;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.cityItem{
+    border-left: 8px solid #269739;
+    background-color: #42484D;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15px;
+    margin: 10px 0 10px;
+    border-radius: 8px;
+}
+
+
+.cityLink{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    border: 1px solid transparent;
+}
+
+.btnRemove{
+    font-size: 20px;
+}

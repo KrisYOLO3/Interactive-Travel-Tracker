@@ -1,0 +1,93 @@
+.header{
+    display: flex;
+    padding: 40px 80px;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 5;
+    position: relative;
+    height: 70px;
+    margin-bottom: 150px;
+    background-color: transparent;
+    color: inherit ;
+}
+
+.logoLink{
+    display: flex;
+    align-items: center;
+    color: inherit;
+    letter-spacing: 1px;
+     text-shadow: 
+    -1px -1px 0 #000,  
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000; 
+}
+
+.logoImg{
+    width: 70px;
+    height: 60px;
+    margin-right: 20px;
+}
+
+.logoImg >img{
+    width: 100%;
+    height: 100%;
+}
+
+.headerNav{
+    display: flex;
+    align-items: center;  
+    color: inherit;
+}
+
+.headerNavlink{
+    margin-left: 20px;
+    letter-spacing: 1px;
+     text-shadow: 
+    -1px -1px 0 #000,  
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000; 
+}
+
+.logoLink >span{
+    font-size: 24px;
+}
+
+.headerMenu{
+    display: flex;
+    align-items: center;
+}
+
+/* // toggle Btn */
+
+.toggleBtn{
+    position: relative;
+    width: 60px;
+    height: 30px;
+    border-radius: 15px;
+    border: 2px solid var(--border-toggle-btn);
+    background-color: var( --toggle-btn-bg);
+    margin-left: 20px;
+}
+
+.toggleThumb{
+    position: absolute;
+    top: 3px;
+    left: 3px; 
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     transform: translateX(0);
+    transition: transform 0.3s ease;
+}
+
+.modeIcon{
+    font-size: 24px;
+}
+
+.darkThumb {
+  transform: translateX(30px); /* сдвигаем кружок для dark темы */
+}

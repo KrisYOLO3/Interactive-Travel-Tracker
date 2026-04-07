@@ -1,0 +1,65 @@
+.btnSubmit{
+    padding: 15px 25px;
+    background-color: #068506;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 350px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: var(--bg-surface);
+    color: inherit;
+    border-radius: 8px;
+    font-size: 18px;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* Мягкая "дорогая" тень */
+}
+
+.form >div{
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.btnSubmit{
+    width: 150px;
+    padding: 15px;
+    text-align: center;
+    color: var(--text-primary);
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.form input {
+  padding: 14px 18px;
+  border-radius: 12px;
+  width: 100%;
+  border: 2px solid transparent;
+  background-color: var(--bg-page);
+  color: var( --text-secondary);
+  margin: 10px 0 15px;
+  transition: all 0.3s ease;
+}
+
+.form input:focus {
+  background-color: #ffffff;
+  border-color: #008080; 
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(0, 128, 128, 0.1);
+}
+
+.form label {
+  margin-bottom: 10px;
+  color: var( --text-secondary);
+}
+
+.error{
+    color: #ff0000;
+}
+
+.valid{
+    color: green;
+}

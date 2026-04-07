@@ -1,0 +1,61 @@
+.addPlaceForm{
+    padding: 20px;
+    background-color: #42484D;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+}
+
+.addPlaceFormInput{
+    display: flex;
+    flex-direction: column;
+    align-items: start; 
+}
+
+.addPlaceFormInput >textarea{
+    outline: none;
+    resize: none; 
+}
+
+.formInp{
+    width: 100%;
+    border-radius: 8px;
+    background-color: #D6DEE0; 
+    margin: 10px 0 20px;
+    padding: 8px 12px;
+}
+
+.btnsAddPlaceForm{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.addBtn{
+    color: #2D3439;
+    background-color: #00C46A;
+    padding: 8px 16px;
+}
+
+.btnBack{
+    border: 1px solid #ECECEC;
+    padding: 8px 16px;
+    color: #ECECEC;
+}
+
+.inputWrapper{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative;
+}
+
+.countryBadge{
+  position: absolute;
+  right: 10px;
+  top: 40%;
+  transform: translateY(-40%);
+  color:#2D3439;
+}

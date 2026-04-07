@@ -1,0 +1,24 @@
+.homepageСontent{
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 5;  
+}
+
+.homepageСontentWrapper{
+  text-align: center;
+}
+
+.homepageСontentWrapper >h1{
+  margin-bottom: 20px;
+}
+
+.homepageСontentWrapper >p{
+  margin-bottom: 50px;
+}
+
+.btnTrack{
+  color: #42484d;
+  padding: 15px 25px;
+  background-color:  #00C46A;
+}

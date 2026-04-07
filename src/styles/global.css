@@ -1,0 +1,74 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing: border-box;
+}
+
+html, body{
+  height: 100%;
+}
+
+body {
+  font-family: 'Monrope', sans-serif;
+  background: var(--bg-page, #f7f7f7);
+  font-size: 16px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul{
+  list-style-type: none;
+}
+
+.btn{
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background-color: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input{
+  outline: none;
+  border: none;
+}
+
+/* ------- theme--------------- */
+
+body.light{
+    --bg-page: #F0F4F8;
+    --bg-surface: #E2E4EF;
+    --input-bg-color: #DCDDED;
+    --text-primary: #E2E8F0; 
+    --header-text:  #E2E8F0; 
+    --text-secondary: #4C556E;
+    --overlay-bg: rgba(113, 114, 118, 0.12);
+    --active: #CDD0E7;
+    --toggle-btn-bg: transparent;
+    --border-toggle-btn: #E2E4EF;
+  
+}
+
+body.dark{
+    --bg-page: #0F172A;
+    --bg-surface: #1E293B;
+    --input-bg-color: #15203C;
+    --text-primary: #E2E8F0;
+    --text-secondary: #94A3B8;
+    --header-text: #E2E8F0;
+    --overlay-bg: rgba(15, 23, 42, 0.75);
+    --active: #334155;
+    --toggle-btn-bg: transparent;
+    --border-toggle-btn: #E2E4EF;
+
+}
+
+.leaflet-container {
+  filter: brightness(1.1) saturate(0.8);
+}
+     

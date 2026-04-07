@@ -1,0 +1,21 @@
+.userLogout{
+    padding: 10px 15px;
+    background-color: var(--bg-page);
+    position: fixed;
+    right: 20px;
+    top: 10px;  
+    z-index: 9999;
+    width: 285px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btnNavigate{
+    padding: 6px 12px;
+    text-transform: uppercase;
+    background-color: var(--bg-surface); ;
+}
+
+

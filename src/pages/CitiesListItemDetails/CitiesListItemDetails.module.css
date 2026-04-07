@@ -1,0 +1,45 @@
+.citiesListItemDetails{
+    width: 450px;
+    padding: 20px 30px;
+    background-color: #42484D;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 8 px;
+    align-items: flex-start;
+    min-height: 200px;
+    height: 250px;
+}
+
+.city,
+.wentTo{
+    color: #AAAAAA;
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+.countryWrapper{
+    font-size: 19px;
+    color: #ECECEC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0 20px;
+}
+
+.countryCode{
+    margin-right: 10px;
+}
+
+.date{
+    font-size: 16px;
+    color: #ECECEC;
+    margin: 10px 0 20px;
+}
+
+.cityDetailsBtnBack{
+    padding: 10px 16px;
+    border: 1px solid #ECECEC;
+    text-transform: uppercase;
+}
